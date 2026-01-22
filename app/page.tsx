@@ -412,7 +412,7 @@ export default function Home() {
                     <Input
                       value={shareUrl}
                       readOnly
-                      className="bg-slate-800 border-slate-700 text-slate-100 font-mono text-sm"
+                      className="bg-[#020617] border-[#1E293B] text-[#E5E7EB] caret-[#F8FAFC] font-mono text-sm focus:border-[#DC2626] focus:ring-1 focus:ring-[#DC2626] cursor-text"
                     />
                     <Button
                       onClick={() => {
