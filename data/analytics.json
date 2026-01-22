@@ -3,5 +3,10 @@
     "videoId": "test-123",
     "views": 1,
     "maxCompletionPercentage": 75
+  },
+  {
+    "videoId": "ccdad2a2-14a2-48ec-a17a-ea11987db795",
+    "views": 1,
+    "maxCompletionPercentage": 85.5
   }
 ]
