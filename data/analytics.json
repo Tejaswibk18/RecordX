@@ -1,1 +1,7 @@
-[]
+[
+  {
+    "videoId": "test-123",
+    "views": 1,
+    "maxCompletionPercentage": 0
+  }
+]
