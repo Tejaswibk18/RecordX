@@ -337,7 +337,7 @@ export default function Home() {
                       step="0.1"
                       value={trimStart.toFixed(1)}
                       onChange={(e) => setTrimStart(Math.max(0, Math.min(parseFloat(e.target.value) || 0, trimEnd - 0.1)))}
-                      className="bg-[#020617] border-[#1E293B] text-[#F8FAFC] placeholder:text-[#64748B] caret-[#F8FAFC] focus:border-[#DC2626] focus:ring-1 focus:ring-[#DC2626]"
+                      className="text-white bg-slate-900 border border-slate-700 placeholder:text-slate-400 caret-white focus:border-red-500 focus:ring-1 focus:ring-red-500"
                     />
                   </div>
                   <div className="space-y-2">
@@ -349,7 +349,7 @@ export default function Home() {
                       step="0.1"
                       value={trimEnd.toFixed(1)}
                       onChange={(e) => setTrimEnd(Math.min(videoDuration, Math.max(parseFloat(e.target.value) || videoDuration, trimStart + 0.1)))}
-                      className="bg-[#020617] border-[#1E293B] text-[#F8FAFC] placeholder:text-[#64748B] caret-[#F8FAFC] focus:border-[#DC2626] focus:ring-1 focus:ring-[#DC2626]"
+                      className="text-white bg-slate-900 border border-slate-700 placeholder:text-slate-400 caret-white focus:border-red-500 focus:ring-1 focus:ring-red-500"
                     />
                   </div>
                 </div>
