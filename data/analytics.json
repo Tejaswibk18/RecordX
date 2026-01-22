@@ -2,6 +2,6 @@
   {
     "videoId": "test-123",
     "views": 1,
-    "maxCompletionPercentage": 0
+    "maxCompletionPercentage": 75
   }
 ]
